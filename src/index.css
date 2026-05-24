@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Lora", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-display: "Playfair Display", "Lora", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Theme Core Palette overrides */
+  --color-brand-cream: #F9F7F2;
+  --color-brand-charcoal: #1A1A1A;
+  --color-brand-sage: #7C8363;
+  --color-brand-sage-light: #EBECE4;
+  --color-brand-beige: #E5E2D9;
+
+  /* Redefine brand teal scale to elegant Editorial Sage Green */
+  --color-brand-20: #FCFBF9;
+  --color-brand-50: #F6F5F0;
+  --color-brand-100: #E5E2D9;
+  --color-brand-500: #7C8363;
+  --color-brand-600: #6B7254;
+  --color-brand-700: #5B6147;
+  --color-brand-850: #292B21;
+  --color-brand-900: #1A1A1A;
+
+  /* Match teal color classes */
+  --color-teal-50: #F6F5F0;
+  --color-teal-100: #E5E2D9;
+  --color-teal-500: #7C8363;
+  --color-teal-600: #6B7254;
+  --color-teal-700: #5B6147;
+  --color-teal-800: #464B36;
+  --color-teal-900: #1A1A1A;
+
+  /* Map Slate scale to Editorial warm tones to automatically tint standard containers */
+  --color-slate-50: #F9F7F2;
+  --color-slate-100: #EBECE4;
+  --color-slate-200: #E5E2D9;
+  --color-slate-300: #D8D4CA;
+  --color-slate-400: #A8A49A;
+  --color-slate-550: #6E6A60;
+  --color-slate-600: #59554C;
+  --color-slate-700: #3E3B35;
+  --color-slate-800: #24221E;
+  --color-slate-900: #1A1A1A;
+}
+
+@layer base {
+  body {
+    @apply font-sans antialiased text-brand-charcoal bg-brand-cream selection:bg-brand-sage selection:text-brand-cream;
+  }
+}
+
+/* Custom fade-in and smooth interactive styles */
+.gradient-overlay {
+  background: linear-gradient(180deg, rgba(26, 26, 26, 0.35) 0%, rgba(26, 26, 26, 0.9) 100%);
+}
+
+.glow-teal {
+  box-shadow: 0 0 30px rgba(124, 131, 99, 0.2);
+}
+
+/* Hide scrollbars for slick components details */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

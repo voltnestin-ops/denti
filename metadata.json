@@ -1,0 +1,6 @@
+{
+  "name": "Pune-Dentaland",
+  "description": "A modern, mobile-friendly landing page for Pune-Dentaland Dental Clinic & Implant Center (Pune, India) featuring quick call-to-book, interactive services explorer, working hours, and dental health guides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
